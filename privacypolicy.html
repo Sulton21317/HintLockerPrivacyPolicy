@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - HintLocker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background-color: #000000;
+            color: #00ff00;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            border: 2px solid #00ff00;
+            padding: 30px;
+            background-color: #0a0a0a;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #00ff00;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            letter-spacing: 3px;
+            color: #00ff00;
+            text-shadow: 0 0 10px rgba(0, 255, 0, 0.8);
+            margin-bottom: 10px;
+        }
+
+        .status {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid #00ff00;
+            margin-bottom: 20px;
+        }
+
+        .status-indicator {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .status-dot {
+            width: 10px;
+            height: 10px;
+            background-color: #ff0000;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+
+        h2 {
+            color: #00ff00;
+            font-size: 20px;
+            margin: 30px 0 15px 0;
+            padding: 10px;
+            border-left: 4px solid #00ff00;
+            background-color: rgba(0, 255, 0, 0.05);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h3 {
+            color: #00ff00;
+            font-size: 16px;
+            margin: 20px 0 10px 0;
+            text-transform: uppercase;
+        }
+
+        p {
+            margin: 15px 0;
+            color: #00dd00;
+            text-align: justify;
+        }
+
+        .highlight {
+            background-color: rgba(0, 255, 0, 0.1);
+            border: 1px solid #00ff00;
+            padding: 20px;
+            margin: 20px 0;
+            position: relative;
+        }
+
+        .highlight::before {
+            content: "⚠ ATTENTION";
+            position: absolute;
+            top: -12px;
+            left: 10px;
+            background-color: #000000;
+            padding: 0 10px;
+            font-weight: bold;
+            color: #00ff00;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 20px;
+            margin: 15px 0;
+        }
+
+        ul li {
+            margin: 10px 0;
+            color: #00dd00;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        ul li::before {
+            content: "►";
+            position: absolute;
+            left: 0;
+            color: #00ff00;
+        }
+
+        .section-box {
+            border: 1px solid #00ff00;
+            padding: 20px;
+            margin: 20px 0;
+            background-color: rgba(0, 255, 0, 0.02);
+        }
+
+        .data-badge {
+            display: inline-block;
+            background-color: rgba(255, 0, 0, 0.2);
+            border: 1px solid #ff0000;
+            padding: 5px 15px;
+            margin: 5px;
+            color: #ff0000;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+
+        .security-badge {
+            display: inline-block;
+            background-color: rgba(0, 255, 0, 0.2);
+            border: 1px solid #00ff00;
+            padding: 5px 15px;
+            margin: 5px;
+            color: #00ff00;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+
+        .contact-box {
+            background-color: rgba(0, 255, 0, 0.05);
+            border: 2px solid #00ff00;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .contact-box a {
+            color: #00ff00;
+            text-decoration: none;
+            border-bottom: 1px dashed #00ff00;
+        }
+
+        .contact-box a:hover {
+            text-shadow: 0 0 10px rgba(0, 255, 0, 0.8);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #00ff00;
+            font-size: 14px;
+            color: #00ff00;
+        }
+
+        .timestamp {
+            font-style: italic;
+            color: #00aa00;
+            font-size: 14px;
+        }
+
+        strong {
+            color: #00ff00;
+            font-weight: bold;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .grid-item {
+            border: 1px solid #00ff00;
+            padding: 15px;
+            text-align: center;
+            background-color: rgba(0, 255, 0, 0.03);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>⚡ HINTLOCKER ⚡</h1>
+        <h1>PRIVACY PROTOCOL</h1>
+    </div>
+
+    <div class="status">
+        <div class="status-indicator">
+            <span class="status-dot"></span>
+            <span>SECURE</span>
+        </div>
+        <span class="timestamp">LAST UPDATED: 28.03.2026</span>
+    </div>
+
+    <div class="highlight">
+        <p><strong>MISSION BRIEF:</strong> HintLocker operates on a ZERO-TRUST network model. All your password hints remain 100% local on your device. No cloud. No tracking by HintLocker. Your hints are classified TOP SECRET and never transmitted. App is free and supported by Google AdMob advertisements.</p>
+    </div>
+
+    <h2>§1. OPERATIONAL OVERVIEW</h2>
+    <div class="section-box">
+        <p>HintLocker is a password hint storage application designed with military-grade privacy principles. Your password hints and PIN code are stored entirely offline on your Android device with zero transmission to external servers.</p>
+        <p><strong>CLASSIFICATION LEVEL:</strong> Your sensitive data (hints and PIN) never leaves your device's secure perimeter.</p>
+        <p><strong>INTERNET USAGE:</strong> The app requires internet connection ONLY for displaying Google AdMob advertisements. Your password hints are never transmitted over the network.</p>
+    </div>
+
+    <h2>§2. DATA COLLECTION STATUS</h2>
+    <div class="section-box">
+        <h3>DATA COLLECTED BY HINTLOCKER:</h3>
+        <p style="text-align: center; font-size: 24px; margin: 20px 0;">
+            <span class="data-badge">ZERO</span>
+            <span class="data-badge">NULL</span>
+            <span class="data-badge">NONE</span>
+        </p>
+
+        <p>HintLocker itself does NOT collect, transmit, or store:</p>
+        <ul>
+            <li>Email addresses or contact information</li>
+            <li>Names or personal identifiers</li>
+            <li>Usage analytics or behavioral tracking</li>
+            <li>Crash reports or diagnostics</li>
+            <li>Precise location coordinates or GPS data</li>
+            <li>Your password hints or PIN code</li>
+        </ul>
+
+        <h3 style="margin-top: 30px;">DATA COLLECTED BY GOOGLE ADMOB:</h3>
+        <p>Google AdMob (our advertising partner) automatically collects:</p>
+        <ul>
+            <li><strong>Advertising ID</strong> - Anonymous device identifier for ad serving</li>
+            <li><strong>Device information</strong> - Model, OS version, screen size</li>
+            <li><strong>IP address</strong> - For approximate location (country/city level)</li>
+            <li><strong>Ad interaction data</strong> - Which ads you view or click</li>
+        </ul>
+
+        <div class="highlight">
+            <p><strong>CRITICAL:</strong> AdMob data collection is handled entirely by Google. HintLocker does not access, store, or process any of this data. Your password hints and PIN remain 100% private and local.</p>
+        </div>
+    </div>
+
+    <h2>§3. LOCAL STORAGE PROTOCOL</h2>
+    <div class="section-box">
+        <p>All operational data is stored <strong>EXCLUSIVELY</strong> on your device using Android's secure local storage system:</p>
+        <ul>
+            <li>Password hints (custom cues you create)</li>
+            <li>PIN code (encrypted and hashed)</li>
+            <li>Application preferences and settings</li>
+        </ul>
+
+        <div class="highlight">
+            <p><strong>CRITICAL:</strong> No cloud backup. No server synchronization. No network transmission. Data loss via uninstall is permanent.</p>
+        </div>
+    </div>
+
+    <h2>§4. PERMISSION CLEARANCE</h2>
+    <div class="section-box">
+        <h3>AUTHORIZED PERMISSIONS:</h3>
+        <div class="grid">
+            <div class="grid-item">
+                <strong>VIBRATE</strong>
+                <p style="font-size: 12px; margin-top: 10px;">Haptic feedback for user interface interactions</p>
+            </div>
+            <div class="grid-item">
+                <strong>INTERNET</strong>
+                <p style="font-size: 12px; margin-top: 10px;">Required for displaying advertisements (Google AdMob)</p>
+            </div>
+            <div class="grid-item">
+                <strong>ACCESS_NETWORK_STATE</strong>
+                <p style="font-size: 12px; margin-top: 10px;">Required for ad loading optimization</p>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 30px;">DENIED PERMISSIONS:</h3>
+        <p>HintLocker does NOT request or use:</p>
+        <ul>
+            <li>Camera, microphone, or media access</li>
+            <li>Contacts, calendar, or phone state</li>
+            <li>SMS or calling capabilities</li>
+            <li>Location services (GPS, network, Bluetooth)</li>
+            <li>External storage access</li>
+            <li>Background data or battery optimization bypass</li>
+        </ul>
+    </div>
+
+    <h2>§5. THIRD-PARTY INTEGRATION & ADVERTISING</h2>
+    <div class="section-box">
+        <h3>ADVERTISING PARTNER:</h3>
+        <p style="text-align: center; font-size: 20px; margin: 20px 0;">
+            <span class="security-badge">GOOGLE ADMOB</span>
+        </p>
+
+        <p>HintLocker displays advertisements through <strong>Google AdMob</strong>, Google's mobile advertising platform. This is the ONLY third-party integration in the app.</p>
+
+        <h3 style="margin-top: 30px;">WHAT ADMOB COLLECTS:</h3>
+        <p>Google AdMob may collect and process the following data to serve personalized ads:</p>
+        <ul>
+            <li>Advertising ID (anonymous device identifier)</li>
+            <li>Device information (model, OS version, screen size)</li>
+            <li>Ad interaction data (views, clicks, impressions)</li>
+            <li>IP address (for general location, not precise GPS)</li>
+            <li>App usage data (time spent, ad frequency)</li>
+        </ul>
+
+        <div class="highlight">
+            <p><strong>IMPORTANT:</strong> Google AdMob does NOT have access to your password hints, PIN code, or any data you enter in HintLocker. Your sensitive data remains 100% local and encrypted on your device.</p>
+        </div>
+
+        <h3 style="margin-top: 30px;">WHAT WE DON'T USE:</h3>
+        <ul>
+            <li>No analytics services (Google Analytics, Firebase Analytics, Mixpanel)</li>
+            <li>No social media SDKs (Facebook, Twitter, etc.)</li>
+            <li>No crash reporting tools (Crashlytics, Sentry)</li>
+            <li>No cloud storage providers</li>
+            <li>No tracking or profiling services beyond AdMob</li>
+        </ul>
+
+        <h3 style="margin-top: 30px;">GOOGLE'S PRIVACY POLICY:</h3>
+        <p>For details on how Google processes advertising data, review:</p>
+        <p style="margin-top: 10px;">
+            <a href="https://policies.google.com/privacy" style="color: #00ff00; text-decoration: underline;" target="_blank">Google Privacy Policy</a><br>
+            <a href="https://policies.google.com/technologies/ads" style="color: #00ff00; text-decoration: underline;" target="_blank">How Google Uses Information from Sites or Apps that Use Our Services</a>
+        </p>
+    </div>
+
+    <h2>§6. SECURITY PROTOCOL</h2>
+    <div class="section-box">
+        <h3>DEFENSIVE MEASURES:</h3>
+        <p style="text-align: center; margin: 20px 0;">
+            <span class="security-badge">PIN PROTECTED</span>
+            <span class="security-badge">LOCAL ENCRYPTION</span>
+        </p>
+
+        <p>Your password hints are secured using:</p>
+        <ul>
+            <li>Multi-layer PIN code protection</li>
+            <li>Android secure storage encryption</li>
+            <li>No network exposure or attack surface</li>
+        </ul>
+
+        <div class="highlight">
+            <p><strong>SECURITY NOTICE:</strong> Uninstalling HintLocker results in permanent data destruction. No recovery mechanism exists due to zero-cloud architecture.</p>
+        </div>
+    </div>
+
+    <h2>§7. MINORS CLEARANCE</h2>
+    <div class="section-box">
+        <p>HintLocker collects zero personal information from ALL users, including minors under 13 years of age. The application is COPPA-compliant by design through complete data non-collection.</p>
+    </div>
+
+    <h2>§8. USER RIGHTS & CONTROL</h2>
+    <div class="section-box">
+        <p>Since HintLocker operates on a zero-data-collection model, users have:</p>
+        <ul>
+            <li><strong>100% DATA OWNERSHIP:</strong> All data remains on your device</li>
+            <li><strong>FULL CONTROL:</strong> Delete anytime via app uninstall</li>
+            <li><strong>NO OPT-OUT NEEDED:</strong> Nothing to opt out of</li>
+            <li><strong>NO REQUESTS REQUIRED:</strong> No data exists on external servers</li>
+        </ul>
+    </div>
+
+    <h2>§9. POLICY UPDATES</h2>
+    <div class="section-box">
+        <p>Any modifications to this privacy protocol will be reflected in:</p>
+        <ul>
+            <li>Updated "LAST UPDATED" timestamp</li>
+            <li>In-app notification (offline access required)</li>
+            <li>GitHub repository version control</li>
+        </ul>
+        <p>Users maintain the right to review historical policy versions.</p>
+    </div>
+
+    <h2>§10. TRANSPARENCY COMMITMENT</h2>
+    <div class="section-box">
+        <p>HintLocker's offline-first architecture guarantees:</p>
+        <p style="text-align: center; margin: 20px 0;">
+            <span class="security-badge">AD-SUPPORTED</span>
+            <span class="security-badge">NO USER TRACKING</span>
+            <span class="security-badge">NO DATA SELLING</span>
+        </p>
+        <ul>
+            <li>Free forever through non-intrusive advertising (Google AdMob only)</li>
+            <li>No hidden analytics or behavioral profiling by HintLocker</li>
+            <li>No monetization through selling your personal data</li>
+            <li>Your password hints never transmitted or exposed to advertisers</li>
+            <li>Privacy by design, not by policy</li>
+        </ul>
+    </div>
+
+    <div class="contact-box">
+        <h2 style="margin: 0 0 15px 0;">§11. CONTACT PROTOCOL</h2>
+        <p>For inquiries regarding this privacy protocol:</p>
+        <p style="margin-top: 15px;">
+            <strong>SECURE CHANNEL:</strong><br>
+            <a href="mailto:theoldkmcc@gmail.com">theoldkmcc@gmail.com</a>
+        </p>
+    </div>
+
+    <div class="footer">
+        <p>⚡ HINTLOCKER ⚡</p>
+        <p style="margin-top: 10px;">YOUR HINTS. YOUR DEVICE. YOUR PRIVACY.</p>
+        <p style="margin-top: 10px; font-size: 12px;">AD-SUPPORTED | NO CLOUD | NO USER TRACKING</p>
+    </div>
+</div>
+</body>
+</html>
